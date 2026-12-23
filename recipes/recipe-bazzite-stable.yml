@@ -27,45 +27,12 @@ modules:
         - openrgb
 
   - type: chezmoi
-    repository: https://github.com/OmegaSquad82/dotfiles
+    repository: https://codeberg.org/OmegaSquad82/dotfiles
 
   - type: files
     files:
       - source: system
         destination: /
-
-  - type: default-flatpaks
-    configurations:
-      - scope: system
-        install:
-          # unverified
-          - com.calibre_ebook.calibre
-          - com.synology.SynologyDrive
-          - io.github.pwr_solaar.solaar
-          - org.signal.Signal
-          - org.videolan.VLC
-          # verified
-          - com.daniel15.wcc
-          - com.github.tchx84.Flatseal
-          - com.nextcloud.desktopclient.nextcloud
-          - com.ranfdev.DistroShelf
-          - com.usebottles.bottles
-          - com.vysp3r.ProtonPlus
-          - org.fedoraproject.MediaWriter
-          - info.beyondallreason.bar
-          - io.github.flattool.Warehouse
-          - io.gitlab.librewolf-community
-          - io.github.ungoogled_software.ungoogled_chromium
-          - io.podman_desktop.PodmanDesktop
-          - md.obsidian.Obsidian
-          - org.mozilla.thunderbird_esr
-          - org.kde.gwenview
-          - org.kde.haruna
-          - org.kde.kcalc
-          - org.kde.okular
-          - org.keepassxc.KeePassXC
-          - org.libreoffice.LibreOffice
-          - org.torproject.torbrowser-launcher
 
   - type: systemd
     system:
